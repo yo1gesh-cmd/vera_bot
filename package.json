@@ -1,0 +1,15 @@
+{
+  "name": "vera-bot",
+  "version": "1.0.0",
+  "description": "Vera merchant WhatsApp assistant for the magicpin AI challenge",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest"
+  }
+}
